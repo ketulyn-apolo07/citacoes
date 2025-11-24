@@ -1,0 +1,61 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #ffe48c;
+    background-image: url('imagens/partenon-74829628.jpg'); /* O link da sua imagem */
+    background-color: #ffe48c; /* Cor de fallback (se a imagem falhar) */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(255, 191, 108);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgb(3, 3, 3);
+    max-width: 500px;
+    width: 100%;
+}
+
+.citation-box {
+    margin: 20px 0;
+    padding: 20px;
+    border-left: 5px solid #ffbb00;
+    background-color: #ffda89;
+    border-radius: 5px;
+}
+
+#quote-text {
+    font-size: 1.2em;
+    font-style: italic;
+    margin: 0 0 10px 0;
+    color: #7c0f0f;
+}
+
+#quote-author {
+    display: block;
+    font-weight: bold;
+    text-align: right;
+    color: #a30000;
+}
+
+#new-quote-btn {
+    padding: 10px 20px;
+    font-size: 1em;
+    color: white;
+    background-color: #eca445;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#new-quote-btn:hover {
+    background-color: #ffbb00;
+}
